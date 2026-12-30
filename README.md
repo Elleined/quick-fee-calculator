@@ -6,6 +6,20 @@ Instant GCash / Service Fee calculator with step-by-step calculation breakdown.
 
 https://elleined.github.io/quick-fee-calculator/
 
+## Transaction Guide (Top Banner)
+
+Displayed prominently at the top of the app under the header:
+
+### CASH IN
+- Sila ang magbibigay ng cash (perang papel) sa'yo.
+- Kunin ang GCash number nila.
+- I-send ang pera sa GCash number nila.
+
+### CASH OUT
+- Sila ang magse-send ng pera sa GCash number mo.
+- I-check muna sa GCash app kung pumasok na ang pera.
+- Ibigay ang cash (perang papel) sa kanila.
+
 ## Fee Rate Guide
 
 | Amount Range (₱) | Service Fee (₱) |

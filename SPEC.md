@@ -33,10 +33,19 @@ Let `A` = Customer Amount (positive number, PHP).
 
 ## 3. UI & UX Requirements
 - **Minimal layout only:** No preset "Common Amounts" buttons and no "Quick Add" buttons. Only the essential controls are shown:
-  1. **Customer Amount (₱)** numeric input
-  2. **Results Card** (dark, high-contrast)
-  3. **Clear** button
-  4. **Collapsible Fee Rate Guide**
+  1. **CASH IN & CASH OUT Guide Banner** (prominent top banner directly under the header with Tagalog instructions)
+     - **CASH IN** (emerald-themed):
+       - Sila ang magbibigay ng cash (perang papel) sa'yo.
+       - Kunin ang GCash number nila.
+       - I-send ang pera sa GCash number nila.
+     - **CASH OUT** (sky-themed):
+       - Sila ang magse-send ng pera sa GCash number mo.
+       - I-check muna sa GCash app kung pumasok na ang pera.
+       - Ibigay ang cash (perang papel) sa kanila.
+  2. **Customer Amount (₱)** numeric input
+  3. **Results Card** (dark, high-contrast)
+  4. **Clear** button
+  5. **Collapsible Fee Rate Guide**
 - **Instant live calculation:** Updates on every `input` event; no "Calculate" button required.
 - **Mobile-first input:** Uses `inputmode="numeric"` so mobile devices open the number pad immediately.
 - **Explicit labeling for every number:**
@@ -56,3 +65,4 @@ Let `A` = Customer Amount (positive number, PHP).
 3. No "Common Amounts" or "Quick Add" buttons appear anywhere on the screen.
 4. Clicking **Clear** resets all values to `₱0` and returns focus to the input box.
 5. Every displayed number has a clear text label indicating what it represents.
+6. A prominent **CASH IN** and **CASH OUT** instruction banner appears at the top of the card directly below the header.
